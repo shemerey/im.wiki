@@ -1,4 +1,4 @@
 You can find more documentation about project here
 
-* [Installation](/wiki/Installation)
-* [Store](/wiki/Store)
+* [Installation](/shemerey/im/wiki/Installation)
+* [Store](/shemerey/im/wiki/Store)
