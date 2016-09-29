@@ -55,7 +55,7 @@ This object represents entire `Team` we should keep it as simple and generic as 
 {
   id: '123e456787feb05e1594', // required
   name: 'ReactJS', // required
-  username: 'shemerey', // required
+  userId: userObject.id, // required
   // --- Optional Fields ---
   icon: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
 }
@@ -69,6 +69,7 @@ This object represent each `Channel` within the team. It can be at least two typ
 {
   id: '123e456787feb05e1594', // required
   name: 'general', // required
+  participant_ids: [userObject.id, userObject.id, userObject.id, ...]
   type: 'group', // required, can be one of two ['personal', 'group'] 
   // --- Optional Fields ---
   topic: 'This is default channel',
@@ -81,7 +82,7 @@ This object represents `User` in a team.
 ```js
 {
   id: '123e456787feb05e1594', // required
-  username: 'shemerey', // required
+  userId: 'shemerey', // required
   status: 'online', // required ['online', 'offline', 'inactive', ...]
   // --- Optional Fields ---
   displayName: 'Anton Shemerey',
