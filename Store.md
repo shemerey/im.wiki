@@ -23,6 +23,13 @@ We use redux in order to handle state of the app, our store has following struct
       channelObject
     ]
   },
+  users: {
+    [teamObject.id]: [
+      userObject, 
+      userObject, 
+      userObject
+    ]
+  },
   messages: {
     [`${teamObject.id}#${channelObject.id}`]: [
       messageObject,
@@ -37,6 +44,7 @@ We use redux in order to handle state of the app, our store has following struct
 
 * [Team Object](#teamobject)
 * [Channel Object](#channelobject)
+* [User Object](#userobject)
 * [Message Object](#messageobject)
 
 ### teamObject
@@ -66,10 +74,24 @@ This object represent each `Channel` within the team. It can be at least two typ
   topic: 'This is default channel',
 }
 ```
+### userObject
+
+This object represents `User` in a team.
+
+```js
+{
+  id: '123e456787feb05e1594', // required
+  username: 'shemerey', // required
+  status: 'online', // required ['online', 'offline', 'inactive', ...]
+  // --- Optional Fields ---
+  displayName: 'Anton Shemerey',
+  avatar: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
+}
+``` 
 
 ### messageObject
 
-This object represents message. 
+This object represents `Message`. 
 
 ```js
 {
