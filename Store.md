@@ -35,9 +35,9 @@ We use redux in order to handle state of the app, our store has following struct
 
 ## First Level Objects
 
-* [Team Object](#teamObject)
-* [Channel Object](#channelObject)
-* [Message Object](#messageObject)
+* [Team Object](#teamobject)
+* [Channel Object](#channelobject)
+* [Message Object](#messageobject)
 
 ### teamObject
 
