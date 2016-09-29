@@ -73,14 +73,7 @@ This object represents message.
 
 ```js
 {
-        {
-        username: 'Lesya',
-        to: 'general@chat',
-        
-      },
-
   id: '123e456787feb05e1594', // required
-
   // This is Sender object and it's required
   from: {
     username, // required
