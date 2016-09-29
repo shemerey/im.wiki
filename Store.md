@@ -36,8 +36,8 @@ We use redux in order to handle state of the app, our store has following struct
 ## First Level Objects
 
 * [Team Object](#teamObject)
-* channelObject
-* messageObject
+* [Channel Object](#channelObject)
+* [Message Object](#messageObject)
 
 ### teamObject
 
@@ -64,5 +64,35 @@ This object represent each `Channel` within the team. It can be at least two typ
   type: 'group', // required, can be one of two ['personal', 'group'] 
   // --- Optional Fields ---
   topic: 'This is default channel',
+}
+```
+
+### messageObject
+
+This object represents message. 
+
+```js
+{
+        {
+        username: 'Lesya',
+        to: 'general@chat',
+        
+      },
+
+  id: '123e456787feb05e1594', // required
+
+  // This is Sender object and it's required
+  from: {
+    username, // required
+  },
+  // This is Reciver object and it's required
+  to: {
+    teamId, // required
+    channelId, // required
+  }, 
+
+  text: 'this is Reference site about Lorem Ipsum, giving information ...', // required
+  created_at: new Date(), // required
+  // --- Optional Fields ---
 }
 ```
