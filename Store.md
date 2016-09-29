@@ -77,7 +77,8 @@ This object represents message.
 
   // This is Sender object and it's required
   from: {
-    username, // required
+    teamId, // required
+    channelId, // required
   },
 
   // This is Reciver object and it's required
