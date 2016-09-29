@@ -74,10 +74,12 @@ This object represents message.
 ```js
 {
   id: '123e456787feb05e1594', // required
+
   // This is Sender object and it's required
   from: {
     username, // required
   },
+
   // This is Reciver object and it's required
   to: {
     teamId, // required
@@ -87,5 +89,6 @@ This object represents message.
   text: 'this is Reference site about Lorem Ipsum, giving information ...', // required
   created_at: new Date(), // required
   // --- Optional Fields ---
+  state: 'sent', // can be ['sent', 'recived', 'seen', 'edited', ...]
 }
 ```
