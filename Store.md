@@ -40,3 +40,15 @@ We use redux in order to handle state of the app, our store has following struct
 * messageObject
 
 ### teamObject
+
+This object represents entire `Team` we should keep it as simple and generic as possible. 
+
+```js
+{
+  id: '123e456787feb05e1594', // required
+  name: 'ReactJS', // required
+  username: 'shemerey', // required
+  // --- Optional Fields ---
+  icon: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
+}
+```
