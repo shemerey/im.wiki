@@ -82,7 +82,7 @@ This object represents `User` in a team.
 ```js
 {
   id: '123e456787feb05e1594', // required
-  userId: 'shemerey', // required
+  username: 'shemerey', // required
   status: 'online', // required ['online', 'offline', 'inactive', ...]
   // --- Optional Fields ---
   displayName: 'Anton Shemerey',
