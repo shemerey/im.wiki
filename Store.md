@@ -90,6 +90,6 @@ This object represents message.
   text: 'this is Reference site about Lorem Ipsum, giving information ...', // required
   created_at: new Date(), // required
   // --- Optional Fields ---
-  state: 'sent', // can be ['sent', 'recived', 'seen', 'edited', ...]
+  state: 'new', // can be ['new', 'sent', 'recived', 'seen', 'edited', ...]
 }
 ```
