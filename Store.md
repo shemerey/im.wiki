@@ -52,3 +52,17 @@ This object represents entire `Team` we should keep it as simple and generic as 
   icon: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
 }
 ```
+
+### channelObject
+
+This object represent each `Channel` within the team. It can be at least two types `personal` and `group`  
+
+```js
+{
+  id: '123e456787feb05e1594', // required
+  name: 'general', // required
+  type: 'group', // required, can be one of two ['personal', 'group'] 
+  // --- Optional Fields ---
+  topic: 'This is default channel',
+}
+```
