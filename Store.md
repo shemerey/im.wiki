@@ -56,6 +56,7 @@ This object represents entire `Team` we should keep it as simple and generic as 
   id: '123e456787feb05e1594', // required
   name: 'ReactJS', // required
   userId: userObject.id, // required
+  status: 'new', // required ['new', 'online', 'offline']
   // --- Optional Fields ---
   icon: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
 }
