@@ -17,20 +17,20 @@ We use redux in order to handle state of the app, our store has following struct
        [teamObject.id]: channelObject
   },
   channels: {
-    [teamObject.id]: [
+    [teamObject.id]: {
       [channelObject.id]: channelObject, 
       [channelObject.id]: channelObject, 
       [channelObject.id]: channelObject,
       ...
-    ]
+    }
   },
   users: {
-    [teamObject.id]: [
+    [teamObject.id]: {
       [userObject.id]: userObject, 
       [userObject.id]: userObject, 
       [userObject.id]: userObject,
       ...
-    ]
+    }
   },
   messages: {
     [`${teamObject.id}#${channelObject.id}`]: [
