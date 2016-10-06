@@ -53,12 +53,11 @@ This object represents entire `Team` we should keep it as simple and generic as 
 
 ```js
 {
-  id: '123e456787feb05e1594', // required
-  name: 'ReactJS', // required
-  userId: userObject.id, // required
-  status: 'new', // required ['new', 'online', 'offline']
-  // --- Optional Fields ---
-  icon: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
+  this.id = id || _.uniqueId()
+  this.userId = userId
+  this.name = name
+  this.icon = icon || 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png'
+  this.status = status || 'new'
 }
 ```
 
@@ -68,15 +67,15 @@ This object represent each `Channel` within the team. It can be at least two typ
 
 ```js
 {
-    this.id = id || _.uniqueId()
-    this.teamId = teamId
-    this.name = name
-    this.type = type
-    this.topic = topic
-    this.memberIds = memberIds || []
-    this.isMember = isMember || false
-    this.unreadCount = unreadCount || 0
-    this.lastRead = lastRead || new Date()
+  this.id = id || _.uniqueId()
+  this.teamId = teamId
+  this.name = name
+  this.type = type
+  this.topic = topic
+  this.memberIds = memberIds || []
+  this.isMember = isMember || false
+  this.unreadCount = unreadCount || 0
+  this.lastRead = lastRead || new Date()
 }
 ```
 ### userObject
@@ -85,12 +84,13 @@ This object represents `User` in a team.
 
 ```js
 {
-  id: '123e456787feb05e1594', // required
-  username: 'shemerey', // required
-  status: 'online', // required ['online', 'offline', 'inactive', ...]
-  // --- Optional Fields ---
-  displayName: 'Anton Shemerey',
-  avatar: 'http://www.seaicons.com/wp-content/uploads/2015/10/chat-irc-icon.png',
+  this.id = id || _.uniqueId()
+  this.teamId = teamId
+  this.username = username
+  this.avatar = avatar || 'https://i2.wp.com/koding-cdn.s3.amazonaws.com/images/default.avatar.140.png?ssl=1'
+  this.displayName = displayName
+  this.email = email
+  this.status = status || 'online' // required ['online', 'offline', 'inactive', ...]
 }
 ``` 
 
@@ -100,23 +100,11 @@ This object represents `Message`.
 
 ```js
 {
-  id: '123e456787feb05e1594', // required
-
-  // This is Sender object and it's required
-  from: {
-    teamId, // required
-    channelId, // required
-  },
-
-  // This is Reciver object and it's required
-  to: {
-    teamId, // required
-    channelId, // required
-  }, 
-
-  text: 'this is Reference site about Lorem Ipsum, giving information ...', // required
-  created_at: new Date(), // required
-  // --- Optional Fields ---
-  state: 'new', // can be ['new', 'sent', 'recived', 'seen', 'edited', ...]
+  this.id = id || _.uniqueId()
+  this.senderId = senderId
+  this.channelId = channelId
+  this.text = text
+  this.createdAt = createdAt || new Date()
+  this.state = state || 'new'
 }
 ```
