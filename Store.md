@@ -68,12 +68,15 @@ This object represent each `Channel` within the team. It can be at least two typ
 
 ```js
 {
-  id: '123e456787feb05e1594', // required
-  name: 'general', // required
-  participant_ids: [userObject.id, userObject.id, userObject.id, ...]
-  type: 'group', // required, can be one of two ['personal', 'group'] 
-  // --- Optional Fields ---
-  topic: 'This is default channel',
+    this.id = id || _.uniqueId()
+    this.teamId = teamId
+    this.name = name
+    this.type = type
+    this.topic = topic
+    this.memberIds = memberIds || []
+    this.isMember = isMember || false
+    this.unreadCount = unreadCount || 0
+    this.lastRead = lastRead || new Date()
 }
 ```
 ### userObject
