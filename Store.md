@@ -102,11 +102,12 @@ This object represents `Message`.
 
 ```js
 {
-  this.id = id || _.uniqueId()
-  this.senderId = senderId
-  this.channelId = channelId
-  this.text = text
-  this.createdAt = createdAt || new Date()
-  this.state = state || 'new'
+    this.id = id || uniqueId()
+    this.teamId = teamId
+    this.senderId = senderId
+    this.channelId = channelId
+    this.text = text
+    this.createdAt = createdAt || nowTs()
+    this.state = state || 'new'
 }
 ```
