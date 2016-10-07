@@ -33,11 +33,12 @@ We use redux in order to handle state of the app, our store has following struct
     }
   },
   messages: {
-    [`${teamObject.id}#${channelObject.id}`]: [
-      messageObject,
-      messageObject,
-      messageObject,
-    ]
+    [`${teamObject.id}#${channelObject.id}`]: {
+      [messageObject.id]: messageObject,
+      [messageObject.id]: messageObject,
+      [messageObject.id]: messageObject,
+      ...
+    }
   }
 }
 ```
